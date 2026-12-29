@@ -15,6 +15,13 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- 鬆緊調整教學 -->
+  <url>
+    <loc>https://lioncchub.github.io/lioncchub/adjust.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- 購前須知 -->
   <url>
     <loc>https://lioncchub.github.io/lioncchub/notice.html</loc>
