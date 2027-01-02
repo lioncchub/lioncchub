@@ -43,11 +43,4 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Google 驗證檔 -->
-  <url>
-    <loc>https://lioncchub.github.io/lioncchub/googleafc4f9256ceec825.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.1</priority>
-  </url>
-
 </urlset>
